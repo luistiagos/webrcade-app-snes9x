@@ -6,7 +6,6 @@ import { GamepadControlsTab, KeyboardControlsTab } from './controls';
 import {
   AppSettingsEditor,
   CustomPauseScreen,
-  EditorScreen,
   GamepadWhiteImage,
   KeyboardWhiteImage,
   PauseScreenButton,
@@ -16,6 +15,7 @@ import {
   SettingsAppWhiteImage,
   SnesBackground,
   TEXT_IDS,
+  ViewControlsEditor,
 } from '@webrcade/app-common';
 
 export class EmulatorPauseScreen extends Component {
@@ -118,7 +118,7 @@ export class EmulatorPauseScreen extends Component {
           />
         ) : null}
         {mode === ModeEnum.CONTROLS ? (
-          <EditorScreen
+          <ViewControlsEditor
             onClose={closeCallback}
             tabs={[
               {
